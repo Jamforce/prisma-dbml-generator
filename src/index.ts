@@ -105,7 +105,10 @@ function buildDbmlHeader(params: {
   note?: string;
   contentHash: string;
 }): string {
-  const safeProjectName = params.projectName.replace(/"/g, '\\"').trim();
+  const safeProjectName = params.projectName
+    .replace(/\\/g, '\\\\')
+    .replace(/"/g, '\\"')
+    .trim();
   const dbType = escapeDbmlSingleQuoted(params.databaseType.trim());
   const noteText = escapeDbmlSingleQuoted(params.note ?? '');
 
