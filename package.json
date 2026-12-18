@@ -1,6 +1,6 @@
 {
   "name": "@jamforce/prisma-dbml-generator",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Offline Prisma generator that outputs DBML using Prisma migrate diff and @dbml/core",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
